@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+.mplcache/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.log
+output/.run.lock
