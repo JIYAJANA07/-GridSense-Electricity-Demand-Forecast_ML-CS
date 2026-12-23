@@ -36,3 +36,8 @@ Historical weather inputs are simulated forecasts. The final day uses the issue 
 The 5:1 shortage-to-surplus cost ratio and 7% peak / 5% off-peak purchase allowances are uncalibrated examples. Peak hours include 07–10 and 18–22. Multiply each published MW estimate by 1.07 or 1.05. The emergency example 640 MW × 1.10 = 704 MW is separate. This simulation cannot establish real purchasing savings.
 
 The file lock uses POSIX fcntl. Use macOS or Linux. Node.js is optional for the JavaScript test only. No database or external chart service is needed.
+## Live Demo
+
+GridSense is deployed on Render and can be accessed online.
+
+[Launch GridSense Application](https://gridsense-electricity-demand-forecast-ml.onrender.com)
